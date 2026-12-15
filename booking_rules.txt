@@ -76,7 +76,6 @@ booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,pri
 205330000129160264,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129160297,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129160318,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000129160451,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129160468,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129160551,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129160641,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
@@ -137,14 +136,10 @@ booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,pri
 205330000129162163,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162186,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162203,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000129162230,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000129162248,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162356,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000129162375,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162398,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162416,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129162440,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000129162459,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000129760302,1,,,,Turen ska förbeställas senast klockan 18:00 dagen innan resa via telefon 0774-44 00 00.,0774-44 00 00
 205330000130099330,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000130099390,1,,,,Turen ska förbeställas senast klockan 18:00 dagen innan resa via telefon 0774-44 00 00.,0774-44 00 00
@@ -183,7 +178,6 @@ booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,pri
 205330000132808062,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000132808264,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000132808419,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000132813574,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000133001159,1,,,,Turen ska förbeställas senast klockan 18:00 dagen innan resa via telefon 0774-44 00 00.,0774-44 00 00
 205330000133307714,1,,,,Turen ska förbeställas senast klockan 18:00 dagen innan resa via telefon 0774-44 00 00.,0774-44 00 00
 205330000133307727,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
@@ -196,7 +190,6 @@ booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,pri
 205330000135452529,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135452554,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135452574,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000135453798,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135453834,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135453862,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135453923,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
@@ -205,10 +198,8 @@ booking_rule_id,booking_type,prior_notice_duration_min,prior_notice_last_day,pri
 205330000135454646,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135454684,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135457388,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000135457405,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135457424,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135457445,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
-205330000135457468,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000135457493,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000136386143,1,,,,Turen ska förbeställas senast 2 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
 205330000136500450,1,,,,Turen ska förbeställas senast 3 timmar före bussens avgångstid från första hållplatsen via telefon 0774-44 00 00.,0774-44 00 00
